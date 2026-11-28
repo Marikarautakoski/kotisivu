@@ -342,7 +342,7 @@ legend {
     margin-bottom: 10px;
 }
 
-.kentta:last-child {
+.field:last-child {
     margin-bottom: 0;
 }
 
@@ -360,7 +360,7 @@ textarea {
     border-radius: 4px;
 }
 
-input:user-invalid, select:user-invalid textarea:user-invalid {
+input:user-invalid, select:user-invalid, textarea:user-invalid {
     border-color: red;
 }
 
@@ -846,13 +846,6 @@ footer {
         font-size: 13px;
     }
 
-    /* Up arrow */  
-    .takaisin-ylos {
-        width: 45px;
-        height: 45px;
-        right: 12px;
-        bottom: 12px;
-        font-size: 1.5rem;
-    }
+  
 
 }
